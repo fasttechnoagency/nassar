@@ -1,0 +1,41 @@
+/* Arabic page typography: generous line-height, no forced Latin tracking. */
+html.cn-ar body{font-family:var(--cn-ar-sans);font-weight:400}
+html.cn-ar [data-t],html.cn-ar .eyebrow,html.cn-ar .cue,html.cn-ar .hero-side,html.cn-ar .door-side,html.cn-ar .door-cue,html.cn-ar .rail,html.cn-ar .dr-ch,html.cn-ar .reel .cap small,html.cn-ar .contact-item small,html.cn-ar .foot-row,html.cn-ar .btn,html.cn-ar .link-arrow{letter-spacing:0!important;text-transform:none!important}
+html.cn-ar .h2,html.cn-ar .hero-title h1,html.cn-ar .hero-sub p,html.cn-ar .chap h2,html.cn-ar .door-head h2,html.cn-ar .dr-chap h3,html.cn-ar .dr-welcome h3,html.cn-ar .fact h4,html.cn-ar .reel .cap b,html.cn-ar .contact-item b,html.cn-ar .map .pin b,html.cn-ar .foot-big{font-family:var(--cn-ar-serif);font-style:normal;letter-spacing:0}
+html.cn-ar .h2{line-height:1.22}
+html.cn-ar .hero-title h1{font-size:clamp(52px,10vw,154px);line-height:1.05;white-space:nowrap}
+html.cn-ar .hero-sub p,html.cn-ar .dr-welcome p{font-family:var(--cn-ar-sans);font-style:normal;line-height:1.7}
+html.cn-ar .chap h2,html.cn-ar .door-head h2,html.cn-ar .dr-chap h3{line-height:1.2}
+html.cn-ar .chap p,html.cn-ar .dr-chap p,html.cn-ar .lead{line-height:1.9}
+html.cn-ar .chap,html.cn-ar .dr-chap{left:auto;right:var(--pad);text-align:right}
+html.cn-ar .chap.final{left:50%;right:auto;text-align:center}
+html.cn-ar .rail{right:auto;left:var(--pad)}
+html.cn-ar .rail div{flex-direction:row-reverse}
+html.cn-ar .dr-ch{right:auto;left:var(--pad)}
+html.cn-ar .dr-ch li{flex-direction:row-reverse}
+html.cn-ar .reel .cap{text-align:right}
+html.cn-ar .contact-item b[dir="ltr"],html.cn-ar .contact-item a[href^="tel"] b{direction:ltr;unicode-bidi:isolate}
+html.cn-ar .foot-big{font-size:clamp(54px,12vw,190px);line-height:1.1}
+html.cn-ar .lb-open{white-space:nowrap}
+@media (max-width:760px){
+  html.cn-ar .hero-title h1{font-size:clamp(48px,15vw,88px);line-height:1.1}
+  html.cn-ar .chap,html.cn-ar .dr-chap{left:20px;right:20px}
+  html.cn-ar .chap.final{left:50%;right:auto}
+  html.cn-ar .foot-big{font-size:clamp(48px,15vw,86px)}
+}
+html.cn-ar [data-t]{letter-spacing:0!important;text-transform:none!important}
+html.cn-ar .nav-links a[data-t],html.cn-ar .mmenu-foot [data-t],html.cn-ar .dish-buy [data-t],html.cn-ar .btn [data-t],html.cn-ar .btn[data-t]{font-family:var(--cn-ar-sans);font-size:14px}
+html.cn-ar .mmenu a.m [data-t]{font-family:var(--cn-ar-serif)}
+html.cn-ar .dish-price small{letter-spacing:0;font-family:var(--cn-ar-sans);font-size:12px;text-transform:none}
+.cn-l10n[dir=rtl] .pprice small,.cn-l10n[dir=rtl] .pbody .eyebrow,.cn-l10n[dir=rtl] .cat,.cn-l10n[dir=rtl] .padd,.cn-l10n[dir=rtl] .ptag,.cn-l10n[dir=rtl] .shop-meta,.cn-l10n[dir=rtl] .shop-meta button,.cn-l10n[dir=rtl] .og-h b,.cn-l10n[dir=rtl] .fld label,.cn-l10n[dir=rtl] .co-sec>b,.cn-l10n[dir=rtl] .pl-row label,.cn-l10n[dir=rtl] .pl-total small,.cn-l10n[dir=rtl] .sum .tot,.cn-l10n[dir=rtl] .citem .rm,.cn-l10n[dir=rtl] .ups button,.cn-l10n[dir=rtl] .dr-mini button,.cn-l10n[dir=rtl] .promo button,.cn-l10n[dir=rtl] .promo input,.cn-l10n[dir=rtl] .ok-no small,.cn-l10n[dir=rtl] .cn-toast button,.cn-l10n[dir=rtl] .part small,.cn-l10n[dir=rtl] .pl-dishes button{letter-spacing:0;text-transform:none}
+.cn-l10n[dir=rtl] .cat,.cn-l10n[dir=rtl] .padd{font-size:13.5px}
+.cn-l10n[dir=rtl] .ptag{font-size:11.5px}
+.cn-l10n[dir=rtl] .pbody .eyebrow{font-size:12px}
+.cn-l10n[dir=rtl] .pl-guests small{margin-left:0;margin-right:6px}
+.cn-l10n[dir=rtl] .pfav{right:auto;left:14px}
+.cn-l10n[dir=rtl] .pquick{right:auto;left:14px}
+.cn-l10n[dir=rtl] .pcard:nth-child(3n+1) .pquick{left:auto;right:14px}
+.cn-l10n[dir=rtl] .ptag{left:auto;right:16px}
+.cn-l10n[dir=rtl] .pcard:nth-child(3n+1) .ptag{right:auto;left:50%}
+.cn-l10n[dir=rtl] .pcard:nth-child(3n) .pimg{border-radius:20px 20px 20px 140px}
+.cn-l10n[dir=rtl] .ord-it .acts{align-items:flex-start}

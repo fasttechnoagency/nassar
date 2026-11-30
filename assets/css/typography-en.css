@@ -1,0 +1,18 @@
+/* English typography: Playfair Display (headings) + Montserrat (text) — formal, clear, refined. Arabic (.cn-ar) is untouched. */
+:root:not(.cn-ar) body{font-weight:400;letter-spacing:.003em;font-variant-numeric:lining-nums}
+/* Playfair is wider than the previous display face: keep one-line titles inside the screen */
+:root:not(.cn-ar) .foot-big{font-size:clamp(50px,13.2vw,222px)}
+:root:not(.cn-ar) .hero-title h1{font-size:clamp(42px,9.4vw,164px)}
+@media (max-width:760px){:root:not(.cn-ar) .hero-title h1{font-size:clamp(48px,16.5vw,104px)}}
+:root:not(.cn-ar) .lead{line-height:1.8}
+:root:not(.cn-ar) .h2,:root:not(.cn-ar) .chap h2,:root:not(.cn-ar) .door-head h2,:root:not(.cn-ar) .dr-chap h3,:root:not(.cn-ar) .planner h3,
+:root:not(.cn-ar) .pm-info h3,:root:not(.cn-ar) .co-main h3,:root:not(.cn-ar) .ok h3,:root:not(.cn-ar) .ord h3{line-height:1.07;letter-spacing:-.005em}
+:root:not(.cn-ar) .hero-title h1,:root:not(.cn-ar) .foot-big{letter-spacing:0}
+/* word-reveal masks: room for Playfair italic swashes & descenders so no letter is clipped */
+:root:not(.cn-ar) .split .w{padding:0 .08em .2em;margin:0 -.08em -.2em}
+:root:not(.cn-ar) .pl-guests,:root:not(.cn-ar) .pl-total b,:root:not(.cn-ar) .pl-list li b,:root:not(.cn-ar) .pprice,:root:not(.cn-ar) .dish-price,
+:root:not(.cn-ar) .citem .lp,:root:not(.cn-ar) .sum .tot b,:root:not(.cn-ar) .ord-it b,:root:not(.cn-ar) .ok-no{font-variant-numeric:lining-nums proportional-nums}
+.pl-list li b{white-space:nowrap}
+:root:not(.cn-ar) #shop .catc__name{font-size:clamp(18px,1.4vw,21px);letter-spacing:-.003em}
+@media (max-width:760px){:root:not(.cn-ar) .door-head h2{line-height:1.08}
+  :root:not(.cn-ar) #shop .pcard__badge{text-transform:none;letter-spacing:0;font-size:9px;font-weight:600;padding:4px 8px;max-width:calc(100% - 48px)}}
